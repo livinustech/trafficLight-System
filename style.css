@@ -1,0 +1,42 @@
+body {
+    background: #222;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.traffic-light {
+    background: #333;
+    width: 100px;
+    padding: 20px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.light {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    margin: 0 auto;
+    background-color: #111;
+    opacity: 0.3;
+    transition: opacity 0.5s;
+}
+
+.red.on {
+    background-color: red;
+    opacity: 1;
+}
+
+.yellow.on {
+    background-color: yellow;
+    opacity: 1;
+}
+
+.green.on {
+    background-color: green;
+    opacity: 1;
+}
